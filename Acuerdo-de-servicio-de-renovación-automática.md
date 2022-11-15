@@ -50,3 +50,21 @@ Cuando lee y acepta este acuerdo y completa el pago, significa que ha leído, en
 4. Otro
 
 1. El derecho de interpretación final es propiedad de Lexiang Sports.
+
+Suscripción automática para desbloquear algunas funciones Instrucciones de membresía
+- Ciclo de suscripción: desbloquear algunas funciones suscripción mensual (renovación automática)
+- Precio de suscripción: ¥35/mes
+- Pago: si elige comprar una membresía, la tarifa se pagará desde su cuenta de iTunes
+- Renovación: si elige la suscripción automática, el sistema deducirá automáticamente la tarifa de su cuenta 24 horas antes del vencimiento de la cuenta de Apple iTunes. Después de que la deducción sea exitosa, el período de suscripción se extenderá por un período de suscripción.
+- Cancelar renovación: si necesita cancelar la suscripción, abra manualmente la "Configuración" del teléfono Apple --> ingrese "iTunes Store y App Store" --> haga clic en "ID de Apple", seleccione "Ver ID de Apple" e ingrese página "Configuración de la cuenta", haga clic en "Suscribirse" y seleccione Miembros de Yuedong para darse de baja. Esta suscripción se renovará automáticamente si no se cierra al menos 24 horas antes del final del período de suscripción
+
+Suscríbete automáticamente para desbloquear todas las funcionesInstrucciones de membresía
+- Ciclo de suscripción: desbloquea todas las funciones suscripción mensual (renovación automática)
+- Precio de suscripción: 50 yenes/mes
+- Pago: si elige comprar una membresía, la tarifa se pagará desde su cuenta de iTunes
+- Renovación: si elige la suscripción automática, el sistema deducirá automáticamente la tarifa de su cuenta 24 horas antes del vencimiento de la cuenta de Apple iTunes. Después de que la deducción sea exitosa, el período de suscripción se extenderá por un período de suscripción.
+- Cancelar renovación: si necesita cancelar la suscripción, abra manualmente la "Configuración" del teléfono Apple --> ingrese "iTunes Store y App Store" --> haga clic en "ID de Apple", seleccione "Ver ID de Apple" e ingrese página "Configuración de la cuenta", haga clic en "Suscribirse" y seleccione Miembros de Yuedong para darse de baja. Esta suscripción se renovará automáticamente si no se cierra al menos 24 horas antes del final del período de suscripción
+
+- Si no elige comprar una membresía, aún puede continuar usándola de forma gratuita. La política de privacidad y el acuerdo de membresía en la aplicación se pueden ver en Centro de suscripciones > Reglas de renovación automática.
+- Acuerdo de servicio de membresía y reglas de renovación automática: https://github.com/supportFor/sport/wiki/Acuerdo-de-servicio-de-renovación-automática
+- Política de privacidad: https://github.com/supportFor/sport/wiki/Pol%C3%ADtica-de-privacidad
