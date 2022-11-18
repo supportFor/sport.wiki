@@ -51,33 +51,33 @@ Cuando lee y acepta este acuerdo y completa el pago, significa que ha leído, en
 
 1. El derecho de interpretación final es propiedad de Lexiang Sports.
 
-La suscripción automática desbloquea todas las funciones Instrucciones de membresía
-- Ciclo de suscripción: desbloquea algunas funciones mensualmente (renovación automática)
+Suscripción mensual continua para desbloquear todas las funciones Instrucciones de membresía
+- Período de suscripción: 1 mes
 - Precio de suscripción: ¥33/mes
-- Método de pago: si elige comprar una membresía, la tarifa se cargará a su cuenta de iTunes
-- Renovación: si elige suscribirse automáticamente, el sistema deducirá automáticamente la tarifa de su cuenta 24 horas antes del vencimiento de su cuenta de Apple iTunes. Después de que la deducción sea exitosa, el período de suscripción se extenderá por un período de suscripción.
-- Cancelar renovación: si necesita cancelar la suscripción, abra manualmente la "Configuración" del teléfono Apple -> ingrese "iTunes Store y App Store" -> haga clic en "ID de Apple", seleccione "Ver ID de Apple" y luego ingrese a la página "Configuración de la cuenta", haga clic en "Suscribirse" y seleccione miembros de Yuedong para darse de baja. Esta suscripción se renovará automáticamente si no se apaga al menos 24 horas antes del final del período de suscripción
+- Método de pago: si elige comprar una membresía, la tarifa se deducirá de su cuenta de iTunes
+- Renovación: si elige suscribirse automáticamente, su cuenta de Apple iTunes se cargará automáticamente 24 horas antes de la fecha de vencimiento. Después de que la deducción sea exitosa, el período de suscripción se extenderá por un período de suscripción.
+- Cancelar renovación: si necesita cancelar la suscripción, abra manualmente la "Configuración" del teléfono Apple -> ingrese "iTunes Store y App Store" -> haga clic en "ID de Apple", seleccione "Ver ID de Apple" y luego ingrese el página "Configuración de la cuenta", haga clic en "Suscribirse" y seleccione Miembros de Yuedong para darse de baja. Esta suscripción se renovará automáticamente si no se apaga al menos 24 horas antes del final del período de suscripción
 
-La suscripción automática desbloquea todas las funciones Instrucciones de membresía
-- Ciclo de suscripción: desbloquea algunas funciones mensualmente (renovación automática)
+Desbloquea todas las funciones por años consecutivos Instrucciones de membresía
+- Período de suscripción: 1 año
 - Precio de suscripción: ¥193/año
-- Método de pago: si elige comprar una membresía, la tarifa se cargará a su cuenta de iTunes
-- Renovación: si elige suscribirse automáticamente, el sistema deducirá automáticamente la tarifa de su cuenta 24 horas antes del vencimiento de su cuenta de Apple iTunes. Después de que la deducción sea exitosa, el período de suscripción se extenderá por un período de suscripción.
-- Cancelar renovación: si necesita cancelar la suscripción, abra manualmente la "Configuración" del teléfono Apple -> ingrese "iTunes Store y App Store" -> haga clic en "ID de Apple", seleccione "Ver ID de Apple" y luego ingrese a la página "Configuración de la cuenta", haga clic en "Suscribirse" y seleccione miembros de Yuedong para darse de baja. Esta suscripción se renovará automáticamente si no se apaga al menos 24 horas antes del final del período de suscripción
+- Método de pago: si elige comprar una membresía, la tarifa se deducirá de su cuenta de iTunes
+- Renovación: si elige suscribirse automáticamente, su cuenta de Apple iTunes se cargará automáticamente 24 horas antes de la fecha de vencimiento. Después de que la deducción sea exitosa, el período de suscripción se extenderá por un período de suscripción.
+- Cancelar renovación: si necesita cancelar la suscripción, abra manualmente la "Configuración" del teléfono Apple -> ingrese "iTunes Store y App Store" -> haga clic en "ID de Apple", seleccione "Ver ID de Apple" y luego ingrese el página "Configuración de la cuenta", haga clic en "Suscribirse" y seleccione Miembros de Yuedong para darse de baja. Esta suscripción se renovará automáticamente si no se apaga al menos 24 horas antes del final del período de suscripción
 
-La suscripción automática desbloquea todas las funciones Instrucciones de membresía
-- Ciclo de suscripción: desbloquea todas las funciones suscripción mensual (renovación automática)
-- Precio de suscripción: ¥43 / mes
-- Método de pago: si elige comprar una membresía, la tarifa se cargará a su cuenta de iTunes
-- Renovación: si elige suscribirse automáticamente, el sistema deducirá automáticamente la tarifa de su cuenta 24 horas antes del vencimiento de su cuenta de Apple iTunes. Después de que la deducción sea exitosa, el período de suscripción se extenderá por un período de suscripción.
-- Cancelar renovación: si necesita cancelar la suscripción, abra manualmente la "Configuración" del teléfono Apple -> ingrese "iTunes Store y App Store" -> haga clic en "ID de Apple", seleccione "Ver ID de Apple" y luego ingrese a la página "Configuración de la cuenta", haga clic en "Suscribirse" y seleccione miembros de Yuedong para darse de baja. Esta suscripción se renovará automáticamente si no se apaga al menos 24 horas antes del final del período de suscripción
+Suscripción mensual continua para desbloquear todas las funciones Instrucciones de membresía
+- Período de suscripción: 1 mes
+- Precio de suscripción: ¥43/mes
+- Método de pago: si elige comprar una membresía, la tarifa se deducirá de su cuenta de iTunes
+- Renovación: si elige suscribirse automáticamente, su cuenta de Apple iTunes se cargará automáticamente 24 horas antes de la fecha de vencimiento. Después de que la deducción sea exitosa, el período de suscripción se extenderá por un período de suscripción.
+- Cancelar renovación: si necesita cancelar la suscripción, abra manualmente la "Configuración" del teléfono Apple -> ingrese "iTunes Store y App Store" -> haga clic en "ID de Apple", seleccione "Ver ID de Apple" y luego ingrese el página "Configuración de la cuenta", haga clic en "Suscribirse" y seleccione Miembros de Yuedong para darse de baja. Esta suscripción se renovará automáticamente si no se apaga al menos 24 horas antes del final del período de suscripción
 
-La suscripción automática desbloquea todas las funciones Instrucciones de membresía
-- Ciclo de suscripción: suscripción mensual para desbloquear todas las funciones (renovación automática)
+Desbloquea todas las funciones por años consecutivos Instrucciones de membresía
+- Período de suscripción: 1 año
 - Precio de suscripción: ¥263/año
-- Método de pago: si elige comprar una membresía, la tarifa se cargará a su cuenta de iTunes
-- Renovación: si elige suscribirse automáticamente, el sistema deducirá automáticamente la tarifa de su cuenta 24 horas antes del vencimiento de su cuenta de Apple iTunes. Después de que la deducción sea exitosa, el período de suscripción se extenderá por un período de suscripción.
-- Cancelar renovación: si necesita cancelar la suscripción, abra manualmente la "Configuración" del teléfono Apple -> ingrese "iTunes Store y App Store" -> haga clic en "ID de Apple", seleccione "Ver ID de Apple" y luego ingrese a la página "Configuración de la cuenta", haga clic en "Suscribirse" y seleccione miembros de Yuedong para darse de baja. Esta suscripción se renovará automáticamente si no se apaga al menos 24 horas antes del final del período de suscripción
+- Método de pago: si elige comprar una membresía, la tarifa se deducirá de su cuenta de iTunes
+- Renovación: si elige suscribirse automáticamente, su cuenta de Apple iTunes se cargará automáticamente 24 horas antes de la fecha de vencimiento. Después de que la deducción sea exitosa, el período de suscripción se extenderá por un período de suscripción.
+- Cancelar renovación: si necesita cancelar la suscripción, abra manualmente la "Configuración" del teléfono Apple -> ingrese "iTunes Store y App Store" -> haga clic en "ID de Apple", seleccione "Ver ID de Apple" y luego ingrese el página "Configuración de la cuenta", haga clic en "Suscribirse" y seleccione Miembros de Yuedong para darse de baja. Esta suscripción se renovará automáticamente si no se apaga al menos 24 horas antes del final del período de suscripción
 
 - Si no elige comprar una membresía, aún puede continuar usándola de forma gratuita. La política de privacidad y el acuerdo de membresía en la aplicación se pueden ver en Centro de suscripciones > Reglas de renovación automática.
 - Acuerdo de servicio de membresía y reglas de renovación automática: https://github.com/supportFor/sport/wiki/Acuerdo-de-servicio-de-renovación-automática
